@@ -1,5 +1,0 @@
-apscheduler
-feedparser
-flask
-python-dotenv
-requests
