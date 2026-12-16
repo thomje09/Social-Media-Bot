@@ -55,7 +55,7 @@ def start_scheduler():
     sched.start()
     subscribe("subscribe")
 
+start_scheduler()
 
 if(__name__ == "__main__"):
-    start_scheduler()
     app.run(host="0.0.0.0", port=config.PORT)
