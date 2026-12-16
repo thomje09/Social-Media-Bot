@@ -9,4 +9,5 @@ dependencies = [
     "feedparser",
     "python-dotenv",
     "apscheduler",
+    "gunicorn>=27.0.1",
 ]
